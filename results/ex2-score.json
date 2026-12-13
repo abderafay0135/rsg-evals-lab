@@ -1,0 +1,20 @@
+{
+  "command": "ex2-score",
+  "at": "2026-12-13T08:23:42.552Z",
+  "yours": {
+    "fails": 2,
+    "passes": 4,
+    "tp": 2,
+    "tn": 4,
+    "dis": []
+  },
+  "unseen": {
+    "fails": 6,
+    "passes": 8,
+    "tp": 6,
+    "tn": 8,
+    "dis": []
+  },
+  "differFromFacilitator": [],
+  "passRateAfterFix": null
+}

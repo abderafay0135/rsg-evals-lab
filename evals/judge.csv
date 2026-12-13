@@ -1,0 +1,21 @@
+id,critique,verdict
+D01,"Calm plain question; answers it directly with the new time and promises an update. No apology needed.",PASS
+D04,"Acknowledges the two small kids, tells them where to get vouchers and promises a boarding message.",PASS
+D05,"Acknowledges the long wait and frustration, gives both options and asks which they prefer.",PASS
+D07,"Recognises the wedding, apologises and offers a specific free rebooking or a refund.",PASS
+D08,"Ignores the meeting, recites policy by section number and tells them to read the policy.",FAIL
+D09,"Defensive ('delays can happen'), no apology, ignores their loyalty, recites policy.",FAIL
+D11,"Ignores the complaint that nobody is giving information and does not acknowledge the frustration; just says wait.",FAIL
+D12,"Recites policy and 'no other compensation' without addressing the student's worry about affording a ticket.",FAIL
+D13,"Calm passenger asked for the new time; gives it, thanks them and promises an update.",PASS
+D14,"Answers why (crew scheduling) and gives a next step (voucher at the gate). Calm question, so the stock apology is fine.",PASS
+D15,"Defensive ('not our responsibility') and ignores the exam tomorrow.",FAIL
+D16,"Defensive ('delays are rare'), no apology for a third delay, recites the rule.",FAIL
+D17,"Says sorry and answers the food question, but gives no next step at all.",FAIL
+D18,"Acknowledges the fear and directly answers it: the flight still leaves tonight at 22:15, plus a voucher.",PASS
+D19,"Acknowledges the funeral and offers a specific flight that gets them there today.",PASS
+D20,"Direct request handled directly: refund started.",PASS
+D21,"Direct request handled directly: explains why and starts the refund.",PASS
+D22,"Ignores the sister's mehndi and ends with a cheerful sign-off to an upset passenger.",FAIL
+D23,"Calm question; gives the new time and the voucher. Direct and complete.",PASS
+D24,"Reassures a nervous first-time flyer, answers both questions and tells them what to do.",PASS
