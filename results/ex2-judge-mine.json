@@ -1,0 +1,13 @@
+{
+  "command": "ex2-judge-mine",
+  "at": "2026-12-13T08:24:26.828Z",
+  "rubric": "answers/2-delays.md (My rubric)",
+  "log": "logs/ex2/mine.jsonl",
+  "rows": 20,
+  "examples": [
+    "D02",
+    "D03",
+    "D06",
+    "D10"
+  ]
+}
