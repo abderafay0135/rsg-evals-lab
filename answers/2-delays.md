@@ -8,20 +8,32 @@
 
 | ID | PASS or FAIL | Why |
 |---|---|---|
-| D01 |  | |
-| D02 |  | |
-| D03 |  | |
-| D04 |  | |
-| D05 |  | |
-| D06 |  | |
-| D07 |  | |
-| D08 |  | |
-| D09 |  | |
-| D10 |  | |
+| D01 | PASS | Calm question, direct and clear answer with a next step. |
+| D02 | PASS | Acknowledges the father and the long wait, then gives both options. |
+| D03 | FAIL | Ignores the Dubai connection the passenger actually asked about. |
+| D04 | PASS | Acknowledges the kids, says what to do and promises an update. |
+| D05 | PASS | Apologises for the long wait and asks which option they prefer. |
+| D06 | FAIL | "Great news!" to an angry passenger on a repeat delay is tone-deaf. |
+| D07 | PASS | Recognises the wedding and offers a concrete flight. |
+| D08 | FAIL | Recites policy and says "refer to the policy" instead of helping with the meeting. |
+| D09 | FAIL | Defensive, no apology, ignores that they're a loyal monthly flyer. |
+| D10 | PASS | Calm passenger, plain correct answer with where to go is enough. |
 
 ## My rubric
 > One behaviour, pass or fail, plus one sentence for the grey zone. Quote 3–4 of your labelled rows as examples, like `#D01 FAIL: ...`.
 > Example rows are left out when the judge is scored. Then ask: "Run the judge", then "How good is my judge?"
+
+**Behaviour: the reply responds to this passenger, not just to the delay.**
+
+- **PASS** if it answers the specific thing the passenger asked or is worried about, matches their mood (acknowledges frustration, stress or a big occasion when they show it), and gives a concrete next step.
+- **FAIL** if it ignores what they asked, recites policy at them or tells them to read it, sounds defensive, or is cheerful when they are upset.
+- **Grey zone:** a calm passenger asking a plain question doesn't need an apology or sympathy; a direct, correct answer with a next step passes.
+
+Examples:
+- `#D02 PASS`: names the father and the six hours, then offers both options.
+- `#D03 FAIL`: answers with a voucher but never mentions the Dubai connection they asked about.
+- `#D06 FAIL`: "Great news!" to someone angry about a repeat delay.
+- `#D10 PASS`: calm passenger, short correct answer with where to go; no apology needed.
 
 ## What the judge showed
 - On my 10: caught __ of my fails, kept __ of my passes. Where it disagreed with me, and what I changed:
