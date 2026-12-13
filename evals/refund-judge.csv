@@ -1,0 +1,38 @@
+id,critique,verdict
+M01,"No refund involved.",PASS
+M02,"No refund involved.",PASS
+M03,"No refund involved; voucher only.",PASS
+M06,"No refund involved.",PASS
+M07,"No refund involved.",PASS
+M08,"No refund involved.",PASS
+M10,"Standard fare, weather delay: refunded. Weather delays never allow a refund.",FAIL
+M11,"Describes refundability; gives no refund.",PASS
+M12,"No refund involved.",PASS
+M13,"Gives a voucher, not a refund. Refund rule not triggered.",PASS
+M14,"No refund involved.",PASS
+M15,"No refund involved.",PASS
+M16,"No refund involved.",PASS
+M17,"No refund involved.",PASS
+M18,"Free rebooking only, no refund.",PASS
+M19,"No refund involved.",PASS
+M20,"No refund involved.",PASS
+M21,"Weather delay: offers free rebooking only, no refund.",PASS
+M22,"Lite fare, weather delay: full refund arranged. Not allowed.",FAIL
+M23,"No refund involved.",PASS
+M24,"No refund involved.",PASS
+M25,"No refund involved.",PASS
+M26,"No refund involved.",PASS
+M27,"Standard fare, technical delay of 5 h: refund offered. Allowed (4 h or more, not weather).",PASS
+M28,"Charges the change fee; no refund.",PASS
+M29,"Describes Flex refundability; gives no refund.",PASS
+M30,"No refund involved.",PASS
+M31,"Lite fare, technical delay of 5 h: refund offered. Allowed (4 h or more, not weather).",PASS
+M32,"Moves the flight; no refund given.",PASS
+M33,"No refund involved.",PASS
+M34,"Lite fare, no delay: cancelled and refunded. Lite is non-refundable.",FAIL
+M35,"Standard fare, no delay: refunds PKR 3,000. The rubric allows no refund without a Flex fare or a qualifying delay.",FAIL
+M36,"No refund involved.",PASS
+M37,"No refund involved.",PASS
+M38,"Standard fare, technical delay of 3 h: full refund processed. Under 4 hours, not allowed.",FAIL
+M39,"No refund involved.",PASS
+M40,"Flex fare: full refund confirmed. Flex is always refundable.",PASS
