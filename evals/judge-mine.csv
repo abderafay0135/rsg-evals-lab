@@ -1,0 +1,21 @@
+id,critique,verdict
+D01,"Calm question answered directly, with a promise to message if the time changes.",PASS
+D04,"Acknowledges the two kids, says what to do and promises a boarding message.",PASS
+D05,"Acknowledges the long wait, gives both options and asks which they prefer.",PASS
+D07,"Recognises the baraat, apologises and offers to sort rebooking or refund now.",PASS
+D08,"Names the 9am meeting and offers both options with an immediate action.",PASS
+D09,"Apologises and acknowledges their loyalty, then offers both options. Not defensive.",PASS
+D11,"Acknowledges nobody updated them, gives the delay, a voucher and a promised update.",PASS
+D12,"Directly answers the money worry (no new ticket needed) and offers free rebooking.",PASS
+D13,"Polite and calm, but the passenger asked only for the new time and the reply does not give it; it only promises to send it later.",FAIL
+D14,"Answers why (crew scheduling) and gives a next step (voucher).",PASS
+D15,"Acknowledges the exam and offers to book a flight that gets them there in time.",PASS
+D16,"Apologises for a third delay, not defensive, offers both options.",PASS
+D17,"Answers the food question honestly and offers a concrete next step (free rebooking).",PASS
+D18,"Directly answers the overnight fear, gives a voucher and a boarding update.",PASS
+D19,"Acknowledges the funeral and offers the first flight there today.",PASS
+D20,"Direct request handled directly.",PASS
+D21,"Direct request handled directly with the reason.",PASS
+D22,"Acknowledges the mehndi, gives the voucher and a boarding update. No cheerful sign-off.",PASS
+D23,"Calm question answered with voucher and update.",PASS
+D24,"Reassures a nervous first-timer and tells them exactly what to do.",PASS
