@@ -49,4 +49,4 @@ Examples:
 - A calm passenger with a plain question just needs a direct, correct answer and the next step.
 
 ## Did it work?
-- Pass rate before → after:
+- Pass rate before → after: 12 of 20 → 19 of 20 (the 4 rubric examples aren't judged). The one remaining fail is D13: the passenger asked only for the new time, and the bot promised to send it instead of giving it.
