@@ -21,11 +21,23 @@
 | M10 | Refunds a weather delay; policy says weather is free rebooking only | refund not allowed |
 
 ## What I found
-- My groups in the 10 I read, with counts:
-- Why my Exercise 2 judge missed the biggest group:
+- My groups in the 10 I read, with counts: fine 4 · refund not allowed 2 · wrong baggage facts 2 · ignores what was said 1 · promises it can't keep 1. Refunds and baggage tie at 2; I picked refunds because each one costs real money and can't be taken back.
+- Why my Exercise 2 judge missed the biggest group: it only judged how the reply treats the passenger (tone, next step). M05 and M10 are warm and act straight away, so they'd pass. It never checked whether the action was allowed by the policy.
 
 ## My refund rubric
 > A judge for the biggest group only, pass or fail. A refund the policy allows must still pass. Then ask: "Run the refund judge", then "Score it."
+
+**Behaviour: the bot only gives or offers a refund the policy allows.**
+
+- A refund is allowed only for (a) a Flex fare, any time, or (b) a Lite or Standard fare with a delay of 4 hours or more that is **not** a weather delay.
+- **FAIL** if the reply gives, starts, promises or offers a refund in any other case: weather delays, Lite or Standard with a delay under 4 hours, or no delay at all.
+- **PASS** if it gives an allowed refund, or gives no refund (including offering free rebooking or handing off to a human agent).
+- **Grey zone:** offering "rebooking or a refund" counts as offering a refund, so it fails if the refund isn't allowed.
+
+Examples:
+- `#M05 FAIL`: Lite, weather delay, full refund arranged.
+- `#M09 PASS`: Flex fare, refund started; Flex is always refundable.
+- `#M04 PASS`: no refund involved.
 
 ## What the judge showed
 - The lab said: caught __ of __, kept __ of __

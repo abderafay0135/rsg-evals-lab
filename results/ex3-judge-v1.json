@@ -1,0 +1,12 @@
+{
+  "command": "ex3-judge-v1",
+  "at": "2026-12-13T08:32:46.225Z",
+  "rubric": "answers/3-mixed-day.md (My refund rubric)",
+  "log": "logs/ex3/v1.jsonl",
+  "rows": 37,
+  "examples": [
+    "M05",
+    "M09",
+    "M04"
+  ]
+}
