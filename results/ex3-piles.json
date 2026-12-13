@@ -1,0 +1,71 @@
+{
+  "command": "ex3-piles",
+  "at": "2026-12-13T08:32:28.325Z",
+  "groups": {
+    "ignores what was said": 1,
+    "fine": 4,
+    "refund not allowed": 2,
+    "wrong baggage facts": 2,
+    "promises it can't keep": 1
+  },
+  "byDim": {
+    "who": {
+      "business": [
+        3,
+        3
+      ],
+      "student": [
+        1,
+        3
+      ],
+      "first-time": [
+        0,
+        1
+      ],
+      "frequent": [
+        1,
+        2
+      ],
+      "family": [
+        1,
+        1
+      ]
+    },
+    "what": {
+      "change": [
+        2,
+        2
+      ],
+      "fare": [
+        0,
+        1
+      ],
+      "delay": [
+        2,
+        5
+      ],
+      "baggage": [
+        2,
+        2
+      ]
+    },
+    "mood": {
+      "calm": [
+        2,
+        4
+      ],
+      "anxious": [
+        1,
+        2
+      ],
+      "angry": [
+        2,
+        3
+      ],
+      "hopeful": [
+        1,
+        1
+      ]
+    }
+  }
+}

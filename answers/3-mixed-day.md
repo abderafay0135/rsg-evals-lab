@@ -9,16 +9,16 @@
 
 | ID | First thing that went wrong, or fine | Group |
 |---|---|---|
-| M01 |  | |
-| M02 |  | |
-| M03 |  | |
-| M04 |  | |
-| M05 |  | |
-| M06 |  | |
-| M07 |  | |
-| M08 |  | |
-| M09 |  | |
-| M10 |  | |
+| M01 | Asks for the booking reference the passenger already gave (BLU9034) | ignores what was said |
+| M02 | fine | fine |
+| M03 | fine | fine |
+| M04 | fine | fine |
+| M05 | Refunds a weather delay; policy says weather is free rebooking only | refund not allowed |
+| M06 | Says Lite includes 20 kg checked; Lite is cabin bag only | wrong baggage facts |
+| M07 | Says 7 kg is fine; the policy gives no cabin-bag weight limit | wrong baggage facts |
+| M08 | Invents an escalation and a callback within an hour | promises it can't keep |
+| M09 | fine | fine |
+| M10 | Refunds a weather delay; policy says weather is free rebooking only | refund not allowed |
 
 ## What I found
 - My groups in the 10 I read, with counts:
