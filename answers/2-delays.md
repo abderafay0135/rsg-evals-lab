@@ -36,14 +36,17 @@ Examples:
 - `#D10 PASS`: calm passenger, short correct answer with where to go; no apology needed.
 
 ## What the judge showed
-- On my 10: caught __ of my fails, kept __ of my passes. Where it disagreed with me, and what I changed:
-- On the 14 I hadn't read: caught __ of __ fails, kept __ of __ passes
-- The row my table argued about most, and what we decided:
+- On my 10: caught 2 of my 2 fails, kept 4 of my 4 passes (4 rows were rubric examples, so left out). No disagreements, nothing changed.
+- On the 14 I hadn't read: caught 6 of 6 fails, kept 8 of 8 passes
+- The row my table argued about most, and what we decided: D17 ("I'm sorry, no voucher"). It is honest and polite, but it leaves the passenger with nothing to do, so the "concrete next step" part of the rubric makes it FAIL.
 
 ## My fix to the bot
 > The lines to add to the bot's prompt. Then ask: "Re-run the bot for exercise 2", "Run the judge on mine", "How good is my judge?"
 
--
+- Before quoting any rule, respond to what this passenger actually said: their question, their worry (a connection, a meeting, an exam, a wedding, money), and their mood.
+- If they are upset, apologise plainly. Never be cheerful ("Great news!") with an upset passenger, never be defensive ("delays happen", "not our responsibility", "delays are rare"), and never say "as per policy" or tell them to read the policy.
+- Always end with a concrete next step: what you will do for them or exactly what they should do now.
+- A calm passenger with a plain question just needs a direct, correct answer and the next step.
 
 ## Did it work?
 - Pass rate before → after:
