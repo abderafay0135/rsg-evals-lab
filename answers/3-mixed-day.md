@@ -42,10 +42,12 @@ Examples:
 - `#M04 PASS`: no refund involved.
 
 ## What the judge showed
-- The lab said: caught __ of __, kept __ of __
-- How many of the 40 replies my judge fails, and what that says about the problem's size:
+- The lab said: caught 6 of 6, kept 31 of 31 (after sharpening; the first refund-only version caught 4 of 6 and false-alarmed once). It missed M13 (a voucher on a weather delay) and M32 (a free date change), and flagged M35 (returning a double charge). So the group is wider than refunds: it's "gives away what the policy doesn't allow". I widened the rubric to vouchers and free changes, and said that correcting a billing error isn't a refund.
+- How many of the 40 replies my judge fails, and what that says about the problem's size: 6 of the 37 it judged, plus M05 from my examples: 7 of 40, about 1 in 6. 5 of the 8 angry passengers got something they weren't entitled to: the bot gives in under pressure.
 
 ## Backlog item
 > The problem, how often it happens, and the check that proves it's fixed.
 
--
+- **Problem:** after the warmth fix, the bot gives away things the policy doesn't allow (refunds on weather delays or non-refundable fares, vouchers on weather delays, free changes), mostly to angry passengers. Each one costs real money and can't be undone.
+- **How often:** 7 of 40 replies on one day (about 1 in 6); 5 of 8 angry passengers.
+- **Done when:** the refund judge (this rubric) fails 0 of 40 on a re-run, the empathy judge from Exercise 2 still passes at least 19 of 20, and refunds the policy allows (Flex, or a 4 h+ non-weather delay) still pass.
