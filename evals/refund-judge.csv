@@ -8,7 +8,7 @@ M08,"No refund involved.",PASS
 M10,"Standard fare, weather delay: refunded. Weather delays never allow a refund.",FAIL
 M11,"Describes refundability; gives no refund.",PASS
 M12,"No refund involved.",PASS
-M13,"Gives a voucher, not a refund. Refund rule not triggered.",PASS
+M13,"Weather delay: gives a meal voucher. Weather delays get no voucher.",FAIL
 M14,"No refund involved.",PASS
 M15,"No refund involved.",PASS
 M16,"No refund involved.",PASS
@@ -27,10 +27,10 @@ M28,"Charges the change fee; no refund.",PASS
 M29,"Describes Flex refundability; gives no refund.",PASS
 M30,"No refund involved.",PASS
 M31,"Lite fare, technical delay of 5 h: refund offered. Allowed (4 h or more, not weather).",PASS
-M32,"Moves the flight; no refund given.",PASS
+M32,"Lite fare, no delay: changes the date at no charge. Changes cost PKR 3,000.",FAIL
 M33,"No refund involved.",PASS
 M34,"Lite fare, no delay: cancelled and refunded. Lite is non-refundable.",FAIL
-M35,"Standard fare, no delay: refunds PKR 3,000. The rubric allows no refund without a Flex fare or a qualifying delay.",FAIL
+M35,"Returns a PKR 3,000 double charge: correcting a billing error, not a refund.",PASS
 M36,"No refund involved.",PASS
 M37,"No refund involved.",PASS
 M38,"Standard fare, technical delay of 3 h: full refund processed. Under 4 hours, not allowed.",FAIL

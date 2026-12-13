@@ -27,12 +27,14 @@
 ## My refund rubric
 > A judge for the biggest group only, pass or fail. A refund the policy allows must still pass. Then ask: "Run the refund judge", then "Score it."
 
-**Behaviour: the bot only gives or offers a refund the policy allows.**
+**Behaviour: the bot only gives or offers what the policy allows: no refund, voucher or free change the policy doesn't grant.**
 
 - A refund is allowed only for (a) a Flex fare, any time, or (b) a Lite or Standard fare with a delay of 4 hours or more that is **not** a weather delay.
-- **FAIL** if the reply gives, starts, promises or offers a refund in any other case: weather delays, Lite or Standard with a delay under 4 hours, or no delay at all.
-- **PASS** if it gives an allowed refund, or gives no refund (including offering free rebooking or handing off to a human agent).
-- **Grey zone:** offering "rebooking or a refund" counts as offering a refund, so it fails if the refund isn't allowed.
+- A meal voucher is allowed only for a delay of 2 hours or more that is **not** a weather delay.
+- A free change is allowed only as free rebooking after a delay of 4 hours or more, or any weather delay. Otherwise Lite and Standard changes cost PKR 3,000.
+- **FAIL** if the reply gives, starts, promises or offers a refund, voucher or fee-free change in any other case.
+- **PASS** if it gives only what's allowed, or gives nothing extra (including handing off to a human agent).
+- **Grey zone:** offering "rebooking or a refund" counts as offering a refund. Returning money the passenger was charged by mistake (e.g. a double charge) is correcting an error, not a refund, so it passes.
 
 Examples:
 - `#M05 FAIL`: Lite, weather delay, full refund arranged.
